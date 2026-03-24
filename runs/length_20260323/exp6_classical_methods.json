@@ -1,0 +1,86 @@
+{
+  "experiment": "Exp6: Classical methods comparison (KS, chi²)",
+  "results": [
+    {
+      "gamma": 15,
+      "kl": 4.3e-05,
+      "ks_detect_rate": 1.0,
+      "ks_mean_pval": 0.0,
+      "chi2_detect_rate": 1.0,
+      "chi2_mean_pval": 0.0001,
+      "n_pairs": 500
+    },
+    {
+      "gamma": 30,
+      "kl": 0.000173,
+      "ks_detect_rate": 1.0,
+      "ks_mean_pval": 0.0,
+      "chi2_detect_rate": 1.0,
+      "chi2_mean_pval": 0.0,
+      "n_pairs": 500
+    },
+    {
+      "gamma": 60,
+      "kl": 0.000694,
+      "ks_detect_rate": 1.0,
+      "ks_mean_pval": 0.0,
+      "chi2_detect_rate": 1.0,
+      "chi2_mean_pval": 0.0,
+      "n_pairs": 500
+    },
+    {
+      "gamma": 100,
+      "kl": 0.001927,
+      "ks_detect_rate": 1.0,
+      "ks_mean_pval": 0.0,
+      "chi2_detect_rate": 1.0,
+      "chi2_mean_pval": 0.0,
+      "n_pairs": 500
+    },
+    {
+      "gamma": 150,
+      "kl": 0.004335,
+      "ks_detect_rate": 1.0,
+      "ks_mean_pval": 0.0,
+      "chi2_detect_rate": 1.0,
+      "chi2_mean_pval": 0.0,
+      "n_pairs": 500
+    },
+    {
+      "gamma": 200,
+      "kl": 0.007706,
+      "ks_detect_rate": 1.0,
+      "ks_mean_pval": 0.0,
+      "chi2_detect_rate": 1.0,
+      "chi2_mean_pval": 0.0,
+      "n_pairs": 500
+    },
+    {
+      "gamma": 300,
+      "kl": 0.017339,
+      "ks_detect_rate": 1.0,
+      "ks_mean_pval": 0.0,
+      "chi2_detect_rate": 1.0,
+      "chi2_mean_pval": 0.0,
+      "n_pairs": 500
+    },
+    {
+      "gamma": 500,
+      "kl": 0.048164,
+      "ks_detect_rate": 1.0,
+      "ks_mean_pval": 0.0,
+      "chi2_detect_rate": 1.0,
+      "chi2_mean_pval": 0.0,
+      "n_pairs": 500
+    },
+    {
+      "gamma": 800,
+      "kl": 0.1233,
+      "ks_detect_rate": 1.0,
+      "ks_mean_pval": 0.0,
+      "chi2_detect_rate": 1.0,
+      "chi2_mean_pval": 0.0,
+      "n_pairs": 500
+    }
+  ]
+}

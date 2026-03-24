@@ -1,0 +1,27 @@
+{
+  "experiment": "Exp7: Increased sample + ensembling",
+  "N_large": 1500,
+  "K": 5,
+  "results": [
+    {
+      "gamma": 15,
+      "kl": 4.3e-05,
+      "N_per_class": 1500,
+      "K": 5,
+      "single_acc": 0.9667,
+      "single_auc": 0.9921,
+      "ensemble_acc": 0.9689,
+      "ensemble_auc": 0.9978
+    },
+    {
+      "gamma": 200,
+      "kl": 0.007706,
+      "N_per_class": 1500,
+      "K": 5,
+      "single_acc": 0.9978,
+      "single_auc": 1.0,
+      "ensemble_acc": 1.0,
+      "ensemble_auc": 1.0
+    }
+  ]
+}
